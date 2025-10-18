@@ -1,0 +1,20 @@
+{
+  "name": "catarina-adm",
+  "version": "0.1.0",
+  "description": "Base modular para bot de Discord (JS) com Bun",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "bun run src/index.js",
+    "start": "bun run src/index.js"
+  },
+  "dependencies": {
+    "@discordjs/voice": "^0.19.0",
+    "@snazzah/davey": "^0.1.7",
+    "boxen": "^8.0.1",
+    "chalk": "^5.6.2",
+    "discord.js": "^14.23.2",
+    "dotenv": "^17.2.3",
+    "ora": "^9.0.0"
+  }
+}
